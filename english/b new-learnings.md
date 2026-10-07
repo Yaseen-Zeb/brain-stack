@@ -10,6 +10,7 @@
 5. **Active & Passive Voice**
 6. **The Word Concern**
 7. **Adjective + enough + to**
+8. **Also vs Too vs As well vs Either**
 
 
 
@@ -229,3 +230,26 @@ It is used when you want to say that someone or something has the necessary qual
 - It is big enough to fit in the room. یہ کمرے میں فٹ ہونے کے لیے کافی بڑا ہے۔
 - The water is warm enough to swim in. پانی تیراکی کے لیے کافی گرم ہے۔
 - The car is fast enough to win the race. کار ریس جیتنے کے لیے کافی تیز ہے۔
+
+
+
+
+
+# Also vs Too vs As well vs Either
+## Also, Too, As well
+Used in affirmative sentences to mean in addition, too, or as well. It usually goes in the middle of the sentence, before the main verb (also), or at the end of the sentence (too, as well).
+### Examples:
+- I like tea, and I like coffee too/as well.
+- She is coming to the party, and I am coming too/as well.
+- He can swim, and I can too/as well.
+- I like tea, and I also like coffee.
+- She is coming to the party, and I am also coming to the party.
+- He can swim, and I can also swim.
+
+## Either
+Used in place of too, also, or as well when the sentence is negative.
+### Examples:
+- I don't like tea. I don't like coffee either.
+- She is not coming to the party. I am not coming either.
+- He can't swim, and I can't either.
+
