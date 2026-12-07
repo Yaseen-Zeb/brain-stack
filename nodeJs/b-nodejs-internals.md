@@ -10,6 +10,7 @@
 
 # Node.js Architecture
 
+<!-- """"""what is core and thread""""""" A CPU core is physical hardware that can execute instructions independently (running separate programs or tasks), while threads are execution paths defined inside a program by programmer that how this program will be split into parts(threads) so it can progress faster. -->
 ## Main Thread
 The main thread in Node.js is where all JavaScript code executes (via the call stack) and where the event loop runs.
 **Synchronous tasks** run directly on the **call stack**, which executes them line by line.
